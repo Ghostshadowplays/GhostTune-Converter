@@ -4,7 +4,7 @@ moviepy==2.2.1
 imageio==2.38.2
 requests==2.34.2
 Pillow==11.3.0
-imageio-ffmpeg==0.8.1
+imageio-ffmpeg==0.8.2
 numpy==2.5.5
 pyinstaller==6.22.3
 pefile==2024.8.26
