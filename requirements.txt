@@ -1,5 +1,5 @@
 yt-dlp==2026.12.12
-PyQt6==6.12.1
+PyQt6==6.12.2
 moviepy==2.2.1
 imageio==2.38.2
 requests==2.34.2
